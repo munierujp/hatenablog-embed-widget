@@ -6,5 +6,6 @@
   ],
   "validateHttps": true,
   "emptyHostname": false,
-  "validateIntegrityStrict": true
+  "validateIntegrityStrict": true,
+  "validatePackageNames": true
 }
