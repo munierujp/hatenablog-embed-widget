@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'"
+  },
   "name": "hatenablog-embed-widget",
   "devDependencies": {
     "eslint": "^5.16.0",
@@ -6,6 +9,7 @@
     "eslint-plugin-import": "^2.17.2",
     "eslint-plugin-node": "^9.1.0",
     "eslint-plugin-promise": "^4.1.1",
-    "eslint-plugin-standard": "^4.0.0"
+    "eslint-plugin-standard": "^4.0.0",
+    "secretlint": "14.1.0"
   }
 }
